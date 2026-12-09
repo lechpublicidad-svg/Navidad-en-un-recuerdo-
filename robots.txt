@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lechpublicidad-svg.github.io/Navidad-en-un-recuerdo-/sitemap.xml
